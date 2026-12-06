@@ -7,6 +7,7 @@ const paths = {
   close: '<path d="m6 6 12 12M6 18 18 6"/>',
   layers: '<path d="m12 3 10 5-10 5L2 8l10-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/>',
   download: '<path d="M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5"/>',
+  external: '<path d="M14 3h7v7m0-7L10 14M10 3H3v18h18v-7"/>',
   pin: '<path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/>',
   pause: '<path d="M8 5v14M16 5v14"/>',
   play: '<path d="m7 4 14 8-14 8V4Z"/>',
